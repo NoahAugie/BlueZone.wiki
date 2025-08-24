@@ -1,4 +1,4 @@
-# BlueZone – Project Overview
+# BlueZone – Wiki! 
 
 ## What BlueZone Is
 BlueZone is a lightweight Android app that helps skaters and families compare Bay Area skateparks at a glance. I centered the design on real-world decisions: terrain, size, features, cleanliness, safety, and quick links—including a simple family-friendly score.
