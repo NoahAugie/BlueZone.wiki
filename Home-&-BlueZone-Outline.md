@@ -1,4 +1,4 @@
-# BlueZone: Augason Skate Analysis – Project Wiki
+# BlueZone: Augason Skate Analysis – Home and Outline
 
 ## Project Description
 
